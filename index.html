@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vishwam Domadia | CSE Student & Developer</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="main-wrapper">
+        <!-- Top Section: About & Contact (Left), Image/Visual (Right) -->
+        <section class="top-section">
+            <div class="profile-left">
+                <div class="about-pill">About me</div>
+
+                <div class="intro-content">
+                    <h1>Hi! <br> My name is <span class="highlight">Vishwam Domadia.</span></h1>
+                    <h2>Computer Science Engineering Student</h2>
+                    <p>I am Passionate about coding, AI/ML innovation, and leading high-performance project teams.</p>
+                    <p class="objective">My objective: Challenge myself in a new environment to learn, develop, improve
+                        my skills through different projects and contribute more to the company with my abilities.</p>
+                </div>
+
+                <div class="contact-section">
+                    <h3>Contact</h3>
+                    <div class="contact-grid">
+                        <div class="contact-row">
+                            <div class="contact-item">
+                                <i class="fas fa-envelope"></i>
+                                <a href="mailto:vndomadia2006@gmail.com">vndomadia2006@gmail.com</a>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-phone"></i>
+                                <a href="tel:9510295868">+91 95102 95868</a>
+                            </div>
+                        </div>
+                        <div class="contact-row">
+                            <div class="contact-item">
+                                <i class="fab fa-linkedin"></i>
+                                <a href="https://www.linkedin.com/in/vishwam-domadia-32423237b"
+                                    target="_blank">linkedin.com/in/vishwam-domadia</a>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fab fa-github"></i>
+                                <a href="https://github.com/Vishwam1010" target="_blank">github.com/Vishwam1010</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="profile-right">
+                <div class="image-container">
+                    <img src="assets/profile.jpeg" alt="Vishwam Domadia" class="profile-img">
+                </div>
+            </div>
+        </section>
+
+        <!-- Bottom Section: The "Glass Dashboard" -->
+        <section class="dashboard-section glass-card">
+
+            <div class="dashboard-grid">
+                <!-- Education -->
+                <div class="dash-item education">
+                    <h3 class="dash-title">Education <span class="pill">2026 - 2029</span></h3>
+                    <p class="dash-highlight">CHARUSAT UNIVERSITY</p>
+                    <p class="dash-sub">B.Tech Computer Science Engineering</p>
+                </div>
+
+                <!-- Soft Skills -->
+                <div class="dash-item soft-skills">
+                    <h3 class="dash-title">Soft skill</h3>
+                    <div class="skill-list-text">
+                        <p>Teamwork</p>
+                        <p>Critical Thinking</p>
+                        <p>Communication</p>
+                        <p>Time Management</p>
+                        <p>Leadership</p>
+                    </div>
+                </div>
+
+                <!-- Technical Skills (Visual) -->
+                <div class="dash-item tech-skills-visual">
+                    <h3 class="dash-title">Technical skill</h3>
+                    <div class="tech-icons">
+                        <div class="tech-icon" title="C/C++"><i class="fas fa-code"></i></div>
+                        <div class="tech-icon" title="HTML/CSS"><i class="fab fa-html5"></i></div>
+                        <div class="tech-icon" title="Git"><i class="fab fa-git-alt"></i></div>
+                        <div class="tech-icon" title="Linux"><i class="fab fa-linux"></i></div>
+                        <div class="tech-icon" title="VS Code"><i class="fas fa-terminal"></i></div>
+                    </div>
+                </div>
+
+                <!-- Skill Set (List) -->
+                <div class="dash-item skill-set">
+                    <h3 class="dash-title">Skill set</h3>
+                    <div class="skill-cols">
+                        <div class="col">
+                            <p>Software Development</p>
+                            <p>Data Science</p>
+                        </div>
+                        <div class="col">
+                            <p>AI / ML</p>
+                            <p>Problem Solving</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Interests -->
+                <div class="dash-item interests">
+                    <h3 class="dash-title">Interest</h3>
+                    <div class="interest-list">
+                        <span>Innovation</span> <span class="separator">|</span> <span>Technology</span> <span
+                            class="separator">|</span> <span>Robotics</span>
+                    </div>
+                </div>
+
+                <!-- Achievements (Added to fit layout) -->
+                <div class="dash-item achievements">
+                    <h3 class="dash-title">Achievements</h3>
+                    <ul class="achievement-list">
+                        <li>Track & Trace Robot</li>
+                        <li>HackQuest-Arena</li>
+                        <li>C Titans (Hackathon)</li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+        <footer class="simple-footer">
+            <p>&copy; <span id="year"></span> Vishwam Domadia</p>
+        </footer>
+
+    </div>
+
+    <!-- Theme Toggle (Hidden or styled differently for this layout, maybe top right absolute) -->
+    <button id="theme-toggle" class="theme-toggle-fixed" aria-label="Toggle Dark Mode">
+        <i class="fas fa-moon"></i>
+    </button>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
